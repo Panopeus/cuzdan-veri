@@ -1,15 +1,15 @@
 {
  "v": 1,
- "updated": "2026-12-03T08:31:15.185Z",
+ "updated": "2026-12-03T10:31:13.926Z",
  "tcmbDate": "2026-12-02",
  "goldDate": "2026-12-03",
- "goldAt": "2026-12-03T08:30:31.133Z",
+ "goldAt": "2026-12-03T10:30:35.476Z",
  "rates": {
   "USD": 50.8592,
   "EUR": 55.2432,
   "GBP": 66.3277,
-  "GAU": 5978.87,
-  "XAG": 74.515
+  "GAU": 6076.86,
+  "XAG": 75.751
  },
  "hist": {
   "USD": [
@@ -657,7 +657,7 @@
    },
    {
     "d": "2026-12-03",
-    "p": 5978.87
+    "p": 6076.86
    }
   ],
   "XAG": [
@@ -815,7 +815,7 @@
    },
    {
     "d": "2026-12-03",
-    "p": 74.515
+    "p": 75.751
    }
   ]
  },
@@ -2517,7 +2517,7 @@
   "depAvg": 46.17,
   "EURDEP": 1.02,
   "eurAvg": 1.98,
-  "GBPDEP": 1.0381,
+  "GBPDEP": 1.0382,
   "gbpAvg": 3.76
  },
  "source": "Döviz: TCMB gösterge niteliğindeki döviz satış kuru. Gram altın: MetalCharts ons spot fiyatı ÷ 31,1035 × TCMB dolar satış kuru (yaklaşık); eski günler TCMB EVDS, Borsa İstanbul altın kapanışı. Enflasyon: TÜİK Tüketici Fiyat Endeksi (2003=100), TCMB EVDS. Dolar: ABD BLS CPI-U, ABD Hazinesi 4 haftalık bono getirisi. Euro: Eurostat HICP (Euro Bölgesi), ECB hanehalkı mevduat faizi (1 yıla kadar vadeli, yeni işlem). Sterlin: ONS TÜFE (Open Government Licence v3.0), İngiltere Merkez Bankası SONIA. Gümüş: MetalCharts ons spot fiyatı ÷ 31,1035 × TCMB dolar satış kuru.",
