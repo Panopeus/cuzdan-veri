@@ -1,15 +1,15 @@
 {
  "v": 1,
- "updated": "2026-12-02T14:31:05.906Z",
+ "updated": "2026-12-03T06:31:11.752Z",
  "tcmbDate": "2026-12-02",
- "goldDate": "2026-12-02",
- "goldAt": "2026-12-02T14:30:22.201Z",
+ "goldDate": "2026-12-03",
+ "goldAt": "2026-12-03T06:30:34.166Z",
  "rates": {
   "USD": 50.8592,
   "EUR": 55.2432,
   "GBP": 66.3277,
-  "GAU": 5961.21,
-  "XAG": 72.458
+  "GAU": 5993.33,
+  "XAG": 74.726
  },
  "hist": {
   "USD": [
@@ -500,10 +500,6 @@
   ],
   "GAU": [
    {
-    "d": "2026-10-08",
-    "p": 6545.76
-   },
-   {
     "d": "2026-10-09",
     "p": 6620.36
    },
@@ -658,6 +654,10 @@
    {
     "d": "2026-12-02",
     "p": 5961.21
+   },
+   {
+    "d": "2026-12-03",
+    "p": 5993.33
    }
   ],
   "XAG": [
@@ -812,6 +812,10 @@
    {
     "d": "2026-12-02",
     "p": 72.458
+   },
+   {
+    "d": "2026-12-03",
+    "p": 74.726
    }
   ]
  },
@@ -822,7 +826,7 @@
  "cpi": {
   "series": "TP.GENENDEKS.T1",
   "base": "2003=100",
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "m": [
    [
     "2003-01",
@@ -2108,7 +2112,7 @@
      337.511
     ]
    ],
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "EUR": {
    "series": "Eurostat prc_hicp_minr EA TOTAL I15",
@@ -2299,7 +2303,7 @@
      134.93
     ]
    ],
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "GBP": {
    "series": "ONS D7BT (CPI 2015=100)",
@@ -2498,22 +2502,22 @@
      144.9
     ]
    ],
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   }
  },
  "yearAgo": {
-  "asOf": "2026-12-02",
-  "d": "2025-12-02",
-  "USD": 42.4337,
-  "EUR": 49.2669,
-  "GBP": 56.1406,
-  "GAU": 5807,
-  "goldDate": "2025-12-02",
+  "asOf": "2026-12-03",
+  "d": "2025-12-03",
+  "USD": 42.4465,
+  "EUR": 49.4499,
+  "GBP": 56.4109,
+  "GAU": 5826,
+  "goldDate": "2025-12-03",
   "TRYDEP": 1.5606,
   "depAvg": 46.17,
   "EURDEP": 1.02,
   "eurAvg": 1.98,
-  "GBPDEP": 1.0382,
+  "GBPDEP": 1.0381,
   "gbpAvg": 3.76
  },
  "source": "Döviz: TCMB gösterge niteliğindeki döviz satış kuru. Gram altın: MetalCharts ons spot fiyatı ÷ 31,1035 × TCMB dolar satış kuru (yaklaşık); eski günler TCMB EVDS, Borsa İstanbul altın kapanışı. Enflasyon: TÜİK Tüketici Fiyat Endeksi (2003=100), TCMB EVDS. Dolar: ABD BLS CPI-U, ABD Hazinesi 4 haftalık bono getirisi. Euro: Eurostat HICP (Euro Bölgesi), ECB hanehalkı mevduat faizi (1 yıla kadar vadeli, yeni işlem). Sterlin: ONS TÜFE (Open Government Licence v3.0), İngiltere Merkez Bankası SONIA. Gümüş: MetalCharts ons spot fiyatı ÷ 31,1035 × TCMB dolar satış kuru.",
