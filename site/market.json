@@ -1,15 +1,15 @@
 {
  "v": 1,
- "updated": "2026-12-07T14:30:52.801Z",
+ "updated": "2026-12-08T06:31:04.866Z",
  "tcmbDate": "2026-12-07",
- "goldDate": "2026-12-07",
- "goldAt": "2026-12-07T14:30:27.336Z",
+ "goldDate": "2026-12-08",
+ "goldAt": "2026-12-08T06:30:19.107Z",
  "rates": {
   "USD": 51.0205,
   "EUR": 55.3512,
   "GBP": 66.432,
-  "GAU": 6173.45,
-  "XAG": 73.996
+  "GAU": 6211.08,
+  "XAG": 75.18
  },
  "hist": {
   "USD": [
@@ -500,10 +500,6 @@
   ],
   "GAU": [
    {
-    "d": "2026-10-13",
-    "p": 6613.15
-   },
-   {
     "d": "2026-10-14",
     "p": 6503.21
    },
@@ -658,13 +654,13 @@
    {
     "d": "2026-12-07",
     "p": 6173.45
+   },
+   {
+    "d": "2026-12-08",
+    "p": 6211.08
    }
   ],
   "XAG": [
-   {
-    "d": "2026-10-13",
-    "p": 94.432
-   },
    {
     "d": "2026-10-14",
     "p": 89.345
@@ -820,6 +816,10 @@
    {
     "d": "2026-12-07",
     "p": 73.996
+   },
+   {
+    "d": "2026-12-08",
+    "p": 75.18
    }
   ]
  },
@@ -830,7 +830,7 @@
  "cpi": {
   "series": "TP.GENENDEKS.T1",
   "base": "2003=100",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "m": [
    [
     "2003-01",
@@ -2120,7 +2120,7 @@
      337.511
     ]
    ],
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "EUR": {
    "series": "Eurostat prc_hicp_minr EA TOTAL I15",
@@ -2311,7 +2311,7 @@
      134.93
     ]
    ],
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   "GBP": {
    "series": "ONS D7BT (CPI 2015=100)",
@@ -2510,24 +2510,22 @@
      144.9
     ]
    ],
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   }
  },
  "yearAgo": {
-  "asOf": "2026-12-07",
-  "d": "2025-12-05",
-  "USD": 42.4369,
-  "EUR": 49.4588,
-  "GBP": 56.7325,
-  "GAU": 5835,
-  "goldDate": "2025-12-05",
+  "asOf": "2026-12-08",
+  "d": "2025-12-08",
+  "USD": 42.55,
+  "EUR": 49.5896,
+  "GBP": 56.791,
+  "GAU": 5826,
+  "goldDate": "2025-12-08",
   "TRYDEP": 1.5611,
   "depAvg": 46.06,
   "USDDEP": 1.0381,
   "usdAvg": 3.77,
-  "EURDEP": 1.02,
-  "eurAvg": 1.98,
-  "GBPDEP": 1.0377,
+  "GBPDEP": 1.0379,
   "gbpAvg": 3.76
  },
  "source": "Döviz: TCMB gösterge niteliğindeki döviz satış kuru. Gram altın: MetalCharts ons spot fiyatı ÷ 31,1035 × TCMB dolar satış kuru (yaklaşık); eski günler TCMB EVDS, Borsa İstanbul altın kapanışı. Enflasyon: TÜİK Tüketici Fiyat Endeksi (2003=100), TCMB EVDS. Dolar: ABD BLS CPI-U, ABD Hazinesi 4 haftalık bono getirisi. Euro: Eurostat HICP (Euro Bölgesi), ECB hanehalkı mevduat faizi (1 yıla kadar vadeli, yeni işlem). Sterlin: ONS TÜFE (Open Government Licence v3.0), İngiltere Merkez Bankası SONIA. Gümüş: MetalCharts ons spot fiyatı ÷ 31,1035 × TCMB dolar satış kuru.",
